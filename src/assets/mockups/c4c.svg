@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Poppins, Arial, sans-serif">
+  <rect width="640" height="400" fill="#101827"/>
+  <path d="M640 0v400H380z" fill="#E9B64F"/>
+  <g transform="translate(56 64)" font-family="Consolas, Menlo, monospace" font-size="15">
+    <rect width="380" height="270" rx="12" fill="#202020"/>
+    <circle cx="20" cy="20" r="5" fill="#E9B64F"/><circle cx="36" cy="20" r="5" fill="#444"/><circle cx="52" cy="20" r="5" fill="#444"/>
+    <text x="24" y="70" fill="#E9B64F">class <tspan fill="#fff">CodeC4C</tspan> {</text>
+    <text x="48" y="100" fill="#bbb">build(<tspan fill="#E9B64F">"software"</tspan>)</text>
+    <text x="48" y="128" fill="#bbb">teach(<tspan fill="#E9B64F">"digital skills"</tspan>)</text>
+    <text x="48" y="156" fill="#bbb">secure(<tspan fill="#E9B64F">"systems"</tspan>)</text>
+    <text x="48" y="184" fill="#bbb">collaborate()</text>
+    <text x="24" y="214" fill="#E9B64F">}</text>
+    <rect x="40" y="228" width="10" height="18" fill="#E9B64F"/>
+  </g>
+  <g transform="translate(500 200)" fill="none" stroke="#202020" stroke-width="5">
+    <circle r="16"/><circle cx="-60" cy="-70" r="12"/><circle cx="60" cy="-60" r="12"/><circle cx="50" cy="80" r="12"/><circle cx="-50" cy="76" r="12"/>
+    <path d="M-10-12-52-60M12-12 52-50M12 12 42 70M-10 12-42 66"/>
+  </g>
+</svg>

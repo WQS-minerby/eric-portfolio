@@ -1,0 +1,24 @@
+{
+  "name": "eric-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Personal portfolio website and PDF portfolio for Eric — Computer Science Education | Aspiring Software Developer",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "pdf": "node scripts/build-pdf.mjs"
+  },
+  "dependencies": {
+    "@fontsource/poppins": "^5.3.1",
+    "lucide-react": "^1.89.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright-core": "^1.65.2",
+    "vite": "^8.4.2"
+  }
+}

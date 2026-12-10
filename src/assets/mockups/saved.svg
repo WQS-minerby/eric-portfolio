@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Poppins, Arial, sans-serif">
+  <rect width="640" height="400" fill="#FFF5E3"/>
+  <path d="M0 400L0 260 640 140V400z" fill="#E9B64F" opacity=".22"/>
+  <g transform="translate(60 40)">
+    <rect width="520" height="320" rx="14" fill="#202020"/>
+    <text x="24" y="40" fill="#fff" font-size="16" font-weight="700">SAVED <tspan fill="#E9B64F">·</tspan> <tspan font-weight="400" fill="#bbb" font-size="12">Savings group dashboard</tspan></text>
+    <g font-size="10" fill="#bbb">
+      <rect x="24" y="60" width="148" height="70" rx="10" fill="#2c2c2c"/><text x="38" y="82">Members</text><rect x="38" y="96" width="70" height="14" rx="4" fill="#E9B64F"/>
+      <rect x="186" y="60" width="148" height="70" rx="10" fill="#2c2c2c"/><text x="200" y="82">Savings</text><rect x="200" y="96" width="96" height="14" rx="4" fill="#fff"/>
+      <rect x="348" y="60" width="148" height="70" rx="10" fill="#2c2c2c"/><text x="362" y="82">Loans</text><rect x="362" y="96" width="56" height="14" rx="4" fill="#fff"/>
+    </g>
+    <rect x="24" y="146" width="300" height="150" rx="10" fill="#2c2c2c"/>
+    <g fill="#E9B64F"><rect x="48" y="236" width="22" height="44" rx="3"/><rect x="84" y="216" width="22" height="64" rx="3"/><rect x="120" y="226" width="22" height="54" rx="3"/><rect x="156" y="196" width="22" height="84" rx="3"/><rect x="192" y="206" width="22" height="74" rx="3"/><rect x="228" y="180" width="22" height="100" rx="3"/><rect x="264" y="170" width="22" height="110" rx="3"/></g>
+    <text x="40" y="168" fill="#bbb" font-size="10">Monthly savings</text>
+    <rect x="340" y="146" width="156" height="150" rx="10" fill="#fff"/>
+    <text x="354" y="168" fill="#202020" font-size="10" font-weight="600">Receipt</text>
+    <g fill="#ddd"><rect x="354" y="182" width="120" height="6" rx="3"/><rect x="354" y="196" width="90" height="6" rx="3"/><rect x="354" y="210" width="110" height="6" rx="3"/><rect x="354" y="224" width="70" height="6" rx="3"/></g>
+    <rect x="354" y="252" width="128" height="26" rx="6" fill="#E9B64F"/><text x="392" y="269" font-size="10" font-weight="600" fill="#202020">Download</text>
+  </g>
+</svg>

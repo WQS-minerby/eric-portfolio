@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Poppins, Arial, sans-serif">
+  <rect width="640" height="400" fill="#FFF5E3"/>
+  <circle cx="520" cy="90" r="120" fill="#E9B64F" opacity=".25"/>
+  <path d="M0 330h640v70H0z" fill="#202020"/>
+  <g transform="translate(150 110)">
+    <path d="M170 40C120 10 50 10 0 30v200c50-20 120-20 170 10z" fill="#fff" stroke="#202020" stroke-width="4"/>
+    <path d="M170 40c50-30 120-30 170-10v200c-50-20-120-20-170 10z" fill="#fff" stroke="#202020" stroke-width="4"/>
+    <path d="M170 40v200" stroke="#202020" stroke-width="4"/>
+    <g fill="#E9B64F"><rect x="26" y="70" width="110" height="10" rx="5"/><rect x="26" y="96" width="90" height="10" rx="5"/><rect x="26" y="122" width="120" height="10" rx="5"/><rect x="26" y="148" width="70" height="10" rx="5"/></g>
+    <text x="212" y="150" font-size="70" font-weight="800" fill="#202020">Ab</text>
+    <text x="214" y="190" font-size="16" font-weight="600" fill="#777">read · write</text>
+  </g>
+  <text x="40" y="372" font-size="16" font-weight="700" fill="#E9B64F">LLEC <tspan fill="#fff" font-weight="400">· Little Learners English Club</tspan></text>
+</svg>
