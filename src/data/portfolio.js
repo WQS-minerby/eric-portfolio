@@ -26,7 +26,7 @@ export const socials = [
   { id: 'email', label: 'Email', value: 'ericniring@gmail.com', href: 'mailto:ericniring@gmail.com' },
   { id: 'linkedin', label: 'LinkedIn', value: '', href: '' },
   { id: 'github', label: 'GitHub', value: '', href: '' },
-  { id: 'phone', label: 'Telephone', value: '', href: '' }, // e.g. value '+250 7XX XXX XXX', href 'tel:+2507XXXXXXXX'
+  { id: 'phone', label: 'Telephone', value: '0794707599', href: 'tel:+250794707599' },
   { id: 'website', label: 'Website', value: '', href: '' },
 ];
 
