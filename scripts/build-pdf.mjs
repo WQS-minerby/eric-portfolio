@@ -80,6 +80,7 @@ const projectBlock = (p) => `
   </article>`;
 
 const liveSocials = socials.filter((s) => s.href);
+const socialLabel = (s) => s.id === 'phone' ? `${s.label}: ${s.value}` : s.label;
 
 const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Eric — Portfolio</title>
 <style>
@@ -329,7 +330,7 @@ ul{margin:0;padding:0;list-style:none}
       <div><span>${icon('pin', 13)} Location</span><b>${esc(profile.location)}</b></div>
     </div>
     ${liveSocials.filter((s) => s.id !== 'email').length
-      ? `<p class="ct-soc">${liveSocials.filter((s) => s.id !== 'email').map((s) => `<a href="${s.href}">${esc(s.label)}</a>`).join('')}</p>`
+      ? `<p class="ct-soc">${liveSocials.filter((s) => s.id !== 'email').map((s) => `<a href="${s.href}">${esc(socialLabel(s))}</a>`).join('')}</p>`
       : ''}
   </div>
   ${footer(7)}

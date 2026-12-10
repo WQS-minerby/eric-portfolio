@@ -42,7 +42,7 @@ export default function Contact() {
               <li key={s.id}>
                 {s.href ? (
                   <a href={s.href} target={s.href.startsWith('http') ? '_blank' : undefined} rel="noopener noreferrer">
-                    <Icon name={s.id} size={18} /> <span>{s.label}</span>
+                    <Icon name={s.id} size={18} /> <span>{s.id === 'phone' ? `${s.label}: ${s.value}` : s.label}</span>
                   </a>
                 ) : (
                   <span className="soon" title={`${s.label} link coming soon`}>
