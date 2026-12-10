@@ -48,7 +48,7 @@ const sections = ['Profile', 'Education & Skills', 'Projects', 'Projects', 'Expe
 const TOTAL = sections.length + 1;
 const footer = (n) => `
   <footer class="pf">
-    <span class="pf-mark">ERIC<b>.</b></span>
+    <span class="pf-mark">Eric<b>|</b></span>
     <span class="pf-mid">${esc(profile.title)}</span>
     <a href="mailto:${profile.email}">${profile.email}</a>
     <span class="pf-num">${String(n).padStart(2, '0')} / ${String(TOTAL).padStart(2, '0')}</span>
@@ -234,7 +234,7 @@ ul{margin:0;padding:0;list-style:none}
 
 <!-- 1 · COVER -->
 <section class="page cover">
-  <div class="cv-top"><span class="cv-mark">ERIC<b>.</b></span><span>Portfolio · ${new Date().getFullYear()}</span></div>
+  <div class="cv-top"><span class="cv-mark">Eric<b>|</b></span><span>Portfolio · ${new Date().getFullYear()}</span></div>
   <div class="cv-label">
     <p>Professional portfolio</p>
     <strong>Building digital solutions. <em>Empowering learners.</em></strong>

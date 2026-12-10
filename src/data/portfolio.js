@@ -6,7 +6,7 @@
 
 export const profile = {
   name: 'Eric',
-  wordmark: 'ERIC.',
+  wordmark: 'Eric|',
   title: 'Computer Science Education | Aspiring Software Developer',
   tagline: 'Building Digital Solutions. Empowering Learners. Creating Meaningful Impact.',
   intro:

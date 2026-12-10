@@ -1,4 +1,4 @@
-# ERIC. — Personal Portfolio Website & PDF
+# Eric| — Personal Portfolio Website & PDF
 
 Portfolio for **Eric** — *Computer Science Education | Aspiring Software Developer*
 University of Rwanda, College of Education, Rukara Campus.
