@@ -99,6 +99,30 @@ export const statusLabels = {
 
 export const projects = [
   {
+    id: 'modulehub',
+    name: 'ModuleHub',
+    subtitle: 'Academic resources and module management',
+    kind: 'Software project',
+    status: 'completed',
+    mockup: 'modulehub',
+    description:
+      'An academic resource platform where lecturers manage modules and learning materials, and students browse and download resources.',
+    problem:
+      'Students need a reliable way to find learning materials for their modules, while lecturers need a central place to share resources and academic updates.',
+    solution:
+      'A role-based platform for lecturers to manage modules and learning materials, and for students to discover and download resources.',
+    features: [
+      'Role-based access for lecturers and students',
+      'Module and learning-material management',
+      'Browse and download resources',
+      'Announcements and notifications',
+      'Search and filtering',
+    ],
+    tech: ['Next.js', 'TypeScript', 'PostgreSQL', 'Drizzle'],
+    github: '',
+    demo: 'https://modulehub-topaz.vercel.app/',
+  },
+  {
     id: 'campus-meals',
     name: 'Campus Meals',
     subtitle: 'Campus meal plans and dining access',

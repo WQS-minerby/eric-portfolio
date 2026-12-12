@@ -44,7 +44,7 @@ const I = {
 };
 const icon = (k, s = 18) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${I[k] || I.check}</svg>`;
 
-const sections = ['Profile', 'Education & Skills', 'Projects', 'Projects', 'Experience & Leadership', 'Vision & Contact'];
+const sections = ['Profile', 'Education & Skills', 'Projects', 'Projects', 'Projects', 'Experience & Leadership', 'Vision & Contact'];
 const TOTAL = sections.length + 1;
 const footer = (n) => `
   <footer class="pf">
@@ -292,28 +292,33 @@ ul{margin:0;padding:0;list-style:none}
   ${footer(3)}
 </section>
 
-<!-- 4-5 · PROJECTS -->
+<!-- 4-6 · PROJECTS -->
 <section class="page">
-  ${head(3, 'Project', 'portfolio')}
-  ${projects.slice(0, 2).map(projectBlock).join('')}
-  ${footer(4)}
+${head(3, 'Project', 'portfolio')}
+${projects.slice(0, 2).map(projectBlock).join('')}
+${footer(4)}
 </section>
 <section class="page projects-continued">
-  ${head(3, 'Project portfolio', 'continued')}
-  ${projects.slice(2).map(projectBlock).join('')}
-  ${footer(5)}
+${head(3, 'Project portfolio', 'continued')}
+${projects.slice(2, 4).map(projectBlock).join('')}
+${footer(5)}
+</section>
+<section class="page projects-continued">
+${head(3, 'Project portfolio', 'continued')}
+${projects.slice(4).map(projectBlock).join('')}
+${footer(6)}
 </section>
 
-<!-- 6 · EXPERIENCE & LEADERSHIP -->
+<!-- 7 · EXPERIENCE & LEADERSHIP -->
 <section class="page">
   ${head(4, 'Experience &', 'community engagement')}
   <ul class="xp">${experience.map((x) => `<li><span class="dot">${icon(x.icon, 16)}</span><div class="card"><small>${esc(x.context)}</small><h4>${esc(x.title)}</h4><p>${esc(x.text)}</p></div></li>`).join('')}</ul>
   <h3 class="sub" style="margin-top:9mm">${icon('users', 18)} Leadership & professional values</h3>
   <ul class="vals">${values.map((v) => `<li>${esc(v.name)}</li>`).join('')}</ul>
-  ${footer(6)}
+  ${footer(7)}
 </section>
 
-<!-- 7 · VISION, MISSION & CONTACT -->
+<!-- 8 · VISION, MISSION & CONTACT -->
 <section class="page dark">
   ${head(5, 'Vision &', 'mission')}
   <span class="label">Vision</span>
@@ -333,7 +338,7 @@ ul{margin:0;padding:0;list-style:none}
       ? `<p class="ct-soc">${liveSocials.filter((s) => s.id !== 'email').map((s) => `<a href="${s.href}">${esc(socialLabel(s))}</a>`).join('')}</p>`
       : ''}
   </div>
-  ${footer(7)}
+  ${footer(8)}
 </section>
 </body></html>`;
 
